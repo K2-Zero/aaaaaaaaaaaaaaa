@@ -1,0 +1,438 @@
+.design-board {
+  min-height: 100vh;
+  padding: 32px;
+  color: #202725;
+  background: #f3f5f1;
+}
+
+.design-board-head {
+  width: min(1220px, 100%);
+  margin: 0 auto 24px;
+}
+
+.design-board-head p,
+.concept-meta p,
+.mock-topbar p {
+  margin: 0;
+}
+
+.design-board-head p {
+  color: #66736e;
+  font-size: 14px;
+}
+
+.design-board-head h1 {
+  margin: 6px 0 0;
+  font-size: 34px;
+}
+
+.concept {
+  width: min(1220px, 100%);
+  margin: 0 auto 30px;
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #dce4df;
+  border-radius: 8px;
+}
+
+.concept-meta {
+  display: flex;
+  gap: 14px;
+  align-items: start;
+  margin-bottom: 16px;
+}
+
+.concept-meta > span {
+  padding: 6px 10px;
+  color: #ffffff;
+  background: #202725;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.concept-meta h2 {
+  margin: 0 0 4px;
+  font-size: 24px;
+}
+
+.concept-meta p {
+  color: #65726d;
+  line-height: 1.6;
+}
+
+.mock-shell {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--page);
+}
+
+.mock-topbar {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 22px;
+  color: var(--topText);
+  background: var(--top);
+}
+
+.mock-topbar p {
+  margin-bottom: 5px;
+  color: var(--mutedTop);
+  font-size: 13px;
+}
+
+.mock-topbar strong {
+  font-size: 28px;
+}
+
+.mock-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.mock-controls button {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 12px;
+  color: var(--controlText);
+  background: var(--controlBg);
+  border: 1px solid var(--controlLine);
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.mock-controls button:not(.month-control, .today-control) {
+  width: 36px;
+  padding: 0;
+}
+
+.mock-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 16px;
+  padding: 16px;
+}
+
+.mock-calendar,
+.mock-detail {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.mock-week,
+.mock-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.mock-week {
+  padding: 12px 8px;
+  color: var(--softText);
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+
+.mock-days {
+  gap: 1px;
+  background: var(--line);
+}
+
+.mock-day {
+  display: grid;
+  grid-template-rows: auto auto 18px auto;
+  gap: 5px;
+  min-height: 105px;
+  padding: 10px;
+  color: var(--text);
+  text-align: left;
+  background: var(--cell);
+  border: 0;
+}
+
+.mock-day.muted {
+  color: var(--muted);
+  background: var(--mutedCell);
+}
+
+.mock-day.selected {
+  outline: 2px solid var(--select);
+  outline-offset: -2px;
+}
+
+.mock-number {
+  font-size: 28px;
+  font-weight: 850;
+  line-height: 1;
+}
+
+.mock-lunar {
+  color: var(--softText);
+  font-size: 12px;
+}
+
+.mock-tags {
+  display: flex;
+  gap: 4px;
+  min-height: 18px;
+}
+
+.mock-tags i {
+  align-self: start;
+  padding: 3px 6px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.mock-tags .holiday {
+  color: #b43265;
+  background: #ffe5ef;
+}
+
+.mock-tags .workday {
+  color: #986214;
+  background: #ffeeca;
+}
+
+.mock-tags .term {
+  color: var(--termText);
+  background: var(--termBg);
+}
+
+.mock-day b {
+  align-self: end;
+  justify-self: start;
+  padding: 6px 9px;
+  color: #ffffff;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.mock-late b {
+  background: var(--late);
+}
+
+.mock-night b {
+  background: var(--night);
+}
+
+.mock-rest b {
+  background: var(--rest);
+}
+
+.mock-longRest b {
+  background: var(--longRest);
+}
+
+.mock-detail {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+  padding: 18px;
+}
+
+.mock-detail span {
+  color: var(--softText);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.mock-detail h3 {
+  margin: 4px 0 0;
+  font-size: 24px;
+}
+
+.mock-detail > strong {
+  padding: 18px;
+  color: #ffffff;
+  background: var(--longRest);
+  border-radius: 8px;
+  font-size: 26px;
+}
+
+.mock-detail dl {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+}
+
+.mock-detail dl div {
+  padding: 12px;
+  background: var(--detailItem);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.mock-detail dt {
+  color: var(--softText);
+  font-size: 12px;
+}
+
+.mock-detail dd {
+  margin: 4px 0 0;
+  font-weight: 850;
+}
+
+.concept-quiet {
+  --page: #eef4f1;
+  --surface: #fbfdfb;
+  --cell: #ffffff;
+  --mutedCell: #f5f8f6;
+  --top: #123b35;
+  --topText: #f6fffb;
+  --mutedTop: #9bc5bb;
+  --text: #142723;
+  --softText: #64736e;
+  --muted: #a5afab;
+  --line: #dce7e1;
+  --select: #18836f;
+  --controlBg: #ffffff;
+  --controlLine: #d4e1dc;
+  --controlText: #173d36;
+  --late: #5f57c6;
+  --night: #168eaf;
+  --rest: #168878;
+  --longRest: #c43e99;
+  --termText: #1b7284;
+  --termBg: #e4f6f8;
+  --detailItem: #f6faf8;
+}
+
+.concept-mobile {
+  --page: #f5f4ef;
+  --surface: #fffdf8;
+  --cell: #fffdf8;
+  --mutedCell: #f4f0e8;
+  --top: linear-gradient(135deg, #0f8b79, #2d5f91);
+  --topText: #ffffff;
+  --mutedTop: #d1eee6;
+  --text: #18231f;
+  --softText: #716f67;
+  --muted: #aaa69b;
+  --line: #e4ded2;
+  --select: #0f8b79;
+  --controlBg: rgba(255, 255, 255, 0.18);
+  --controlLine: rgba(255, 255, 255, 0.32);
+  --controlText: #ffffff;
+  --late: #684bbd;
+  --night: #208dae;
+  --rest: #238f82;
+  --longRest: #cc3b86;
+  --termText: #1d7180;
+  --termBg: #e0f2f1;
+  --detailItem: #faf7ef;
+}
+
+.concept-dense {
+  --page: #f6f7f9;
+  --surface: #ffffff;
+  --cell: #ffffff;
+  --mutedCell: #f7f8fa;
+  --top: #273142;
+  --topText: #ffffff;
+  --mutedTop: #aab4c3;
+  --text: #17202d;
+  --softText: #647084;
+  --muted: #a8afba;
+  --line: #dfe4ea;
+  --select: #365cbd;
+  --controlBg: #ffffff;
+  --controlLine: #d8dee8;
+  --controlText: #273142;
+  --late: #6652c5;
+  --night: #1e8cb4;
+  --rest: #198c82;
+  --longRest: #b93da0;
+  --termText: #2b7186;
+  --termBg: #e5f4f7;
+  --detailItem: #f8fafc;
+}
+
+.concept-mobile .mock-shell {
+  width: min(460px, 100%);
+  margin: 0 auto;
+}
+
+.concept-mobile .mock-content {
+  grid-template-columns: 1fr;
+}
+
+.concept-mobile .mock-topbar {
+  display: grid;
+}
+
+.concept-mobile .mock-controls {
+  justify-content: space-between;
+}
+
+.concept-mobile .mock-day {
+  min-height: 84px;
+  padding: 7px;
+}
+
+.concept-mobile .mock-number {
+  font-size: 22px;
+}
+
+.concept-mobile .mock-day b {
+  width: 100%;
+  text-align: center;
+  font-size: 12px;
+}
+
+.concept-dense .mock-content {
+  grid-template-columns: minmax(0, 1fr) 260px;
+}
+
+.concept-dense .mock-day {
+  min-height: 92px;
+}
+
+.concept-dense .mock-number {
+  font-size: 24px;
+}
+
+@media (max-width: 860px) {
+  .design-board {
+    padding: 16px;
+  }
+
+  .mock-content,
+  .concept-dense .mock-content {
+    grid-template-columns: 1fr;
+  }
+
+  .mock-topbar {
+    display: grid;
+  }
+
+  .mock-controls {
+    flex-wrap: wrap;
+  }
+
+  .mock-day {
+    min-height: 88px;
+    padding: 7px;
+  }
+
+  .mock-number {
+    font-size: 22px;
+  }
+
+  .mock-day b {
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+  }
+}
